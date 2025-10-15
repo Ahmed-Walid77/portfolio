@@ -1,0 +1,275 @@
+body{
+    box-sizing: border-box;
+    margin: 0px;
+    padding: 0px;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: rgba(0, 0, 0, 0.815); 
+    color: whitesmoke;
+}
+
+html{
+    scroll-behavior: smooth;
+}
+
+.btn{
+    width: 100px;
+    height: 200px;
+    position: absolute;
+    bottom: 0;
+    right: 0;
+    background-color: rgba(0, 0, 0, 0.534);
+}
+
+nav{
+    padding: 0 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    text-align: center;
+    height: 50px;
+    background: linear-gradient(to right ,black,rgba(0, 0, 0, 0.641),black);
+}
+
+nav ul li{
+    list-style-type: none;
+    margin-left: 10px;
+    display: inline-block;
+    padding-top: 15px;
+}
+
+nav ul li a{
+    text-decoration: none;
+    text-transform: uppercase;
+    font-size: 15px;
+    font-weight: bold;
+    color: rgba(255, 0, 0, 0.575);
+}
+
+nav ul li a:hover{
+    color: blue;
+    padding-left: 5px;
+}
+
+nav img{
+    margin: 10px;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    padding: 7px;
+}
+
+
+header{
+    position: relative;
+    height: 40vh;
+    background-image: url("photos/pc.jpg");
+    /* background-image: url("photos/photo-1628258334105-2a0b3d6efee1.avif"); */
+    background-position: center;
+    background-size: cover;
+    background-repeat: no-repeat;
+    color: antiquewhite;
+    padding: 160px 20px;
+    display: flex;
+    justify-content: space-between;
+    overflow: hidden;
+}
+
+header img{
+    height: 300px; 
+    width: 30%;
+    margin: auto;
+    border-radius: 50%;
+    position: relative;
+    top: -100px;
+    /* left: 70px; */
+}
+
+header .titel h1{
+    font-size: 50px;
+    text-transform: uppercase;
+    z-index: 1;
+    font-weight: 800px;
+    transition: all 5s;
+}
+
+header .titel h1:hover{
+    transform: rotate(360deg);
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-weight: 800px;
+    color: blue;
+}
+
+header img:hover{
+    transform: rotate(40deg);
+}
+
+.container-about{
+    text-align: center;
+    line-height: 50px;
+    font-weight: 700;
+    width: 80%;
+    margin: 12px auto;
+    padding: 10px;
+    background: linear-gradient( rgb(0, 0, 0) , rgba(0, 0, 0, 0.558) , rgba(0, 0, 0, 0.459));
+    border-radius: 10px;
+    color: white;
+}
+
+.container-about:hover{
+    background: linear-gradient( rgba(0, 0, 0, 0.878) , rgba(0, 0, 0, 0.415) , transparent);
+    color: rgb(255, 255, 255);
+}
+
+.container-about:hover hr{
+    border: 2px solid blue;
+    border-radius: 5px;
+}
+
+.container-about h2{
+    padding-top: 30px;
+    color: rgb(255, 255, 255);
+    font-size: 50px;
+    font-weight: 900;
+    text-align: center;
+    filter: blur(2px);
+}
+
+h2{
+    padding-top: 30px;
+    color: rgb(0, 0, 0);
+    font-size: 50px;
+    font-weight: 900;
+    text-align: center;
+    filter: blur(2px);
+}
+
+
+.container-about hr{
+    width: 40%;
+    margin: 10pz auto;
+    color: yellow;
+}
+
+
+.work{
+    /* width: 90%;
+    margin: 20px auto;
+    text-align: center; */
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    gap: calc(15px);
+}
+
+.work h4{
+    border: 1px solid red;
+    border-radius: 10px;
+    width: 70%;
+    margin: 25px auto;
+    padding: 9px;
+}
+
+@media screen and (max-width:778px){
+    .work{
+        display: grid;
+        grid-template-columns: repeat(1,1fr);
+    }
+    
+}
+
+
+@media screen and (max-width:768px) {
+    nav {
+        font-size: 10px;
+        display: flex;
+        text-align: center;
+        justify-content: space-between;
+    }
+
+    nav{
+        width: 96%;
+    }
+
+    nav ul li a{
+        font-size: 10px; 
+    }
+}
+
+
+.work img{
+    max-width: 360px;
+    height: 500px;
+    border-radius: 50%;
+}
+
+.work div{
+    text-align: center;
+}
+
+.contact{
+    background-color:rgba(0, 0, 0, 0.622);
+    border-radius: 10px;
+    width: 90%;
+    margin: auto;
+}
+
+.contact h3{
+    text-align: center;
+    padding: 25px;
+    margin-top: 15px;
+}
+
+.contact footer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 40px;
+}
+
+
+.contact footer form input{
+    margin: 25px;
+    border-radius: 10%;
+    background: transparent;
+    outline: none;
+    color: white;
+}
+
+.contact footer form button{
+    width: 97%;
+    border-radius: 15px;
+    background: transparent;
+    color: beige;
+    transition: all 4s;
+    text-align: center;
+}
+
+.contact footer form button:hover{
+    transform: rotate(360deg);
+    height: 35px;
+    background-color: rgba(0, 0, 255, 0.407);
+}
+
+.contact footer form input:focus{
+    width: 100%;
+    margin: auto;
+}
+
+.contact footer textarea{
+    max-height: 70px;
+    min-height: 70px;
+    margin: 25px;
+    border-radius: 10%;
+    background: transparent;
+}
+
+.foot{
+    text-align: center;
+    padding: 10px ;
+    margin-top: 10px;
+    background-color: black;
+    color: bisque;
+    width: auto;
+}
+
+
